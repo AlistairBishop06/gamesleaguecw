@@ -1,0 +1,52 @@
+Setting system date to: 2025-02-01
+
+
+#### Running Test08LeagueTables...
+
+Created Player: Player[displayName=Josh, email=wardlejj@wardle.com, joinDate=2025-02-01, deactivated=false]
+Created Player: Player[displayName=Anna, email=annakw@wardle.com, joinDate=2025-02-01, deactivated=false]
+Created Player: Player[displayName=Dorothy, email=dot@vincentlewis.com, joinDate=2025-02-01, deactivated=false]
+Created Player: Player[displayName=Zebedee, email=zeb@vincentlewis.com, joinDate=2025-02-01, deactivated=false]
+
+Created League: Wordmaster League
+Starting on 2025-02-01
+
+DAILY SCORES (with league points)
+|   S   |  2025-02-01  |   0 (  0) |    4 (  4) |    8 (  8) |    7 (  7) | 
+|   S   |  2025-02-02  |   8 (  8) |   10 ( 10) |    9 (  9) |    6 (  6) | 
+|   M   |  2025-02-03  |   7 (  7) |   10 ( 10) |    2 (  2) |    8 (  8) | 
+|   T   |  2025-02-04  |   9 (  9) |    4 (  4) |    2 (  2) |   10 ( 10) | 
+|   W   |  2025-02-05  |  11 ( 11) |    0 (  0) |   11 ( 11) |    8 (  8) | 
+|   T   |  2025-02-06  |   6 (  6) |    0 (  0) |    0 (  0) |    7 (  7) | 
+|   F   |  2025-02-07  |   3 (  3) |   10 ( 10) |    8 (  8) |    1 (  1) | 
+|   S   |  2025-02-08  |   0 (  0) |   10 ( 10) |    8 (  8) |    2 (  2) | 
+|   S   |  2025-02-09  |   1 (  1) |    1 (  1) |    4 (  4) |    2 (  2) | 
+|   M   |  2025-02-10  |   8 (  8) |    5 (  5) |   11 ( 11) |    2 (  2) | 
+|   T   |  2025-02-11  |  11 ( 11) |    9 (  9) |    2 (  2) |    1 (  1) | 
+|   W   |  2025-02-12  |   9 (  9) |   11 ( 11) |   10 ( 10) |    0 (  0) | 
+|   T   |  2025-02-13  |  11 ( 11) |    5 (  5) |   10 ( 10) |    2 (  2) | 
+|   F   |  2025-02-14  |   1 (  1) |   10 ( 10) |    7 (  7) |    3 (  3) | 
+|   S   |  2025-02-15  |   6 (  6) |    7 (  7) |    7 (  7) |   11 ( 11) | 
+|   S   |  2025-02-16  |   4 (  4) |   11 ( 11) |    9 (  9) |   11 ( 11) | 
+|   M   |  2025-02-17  |  10 ( 10) |    3 (  3) |   11 ( 11) |    3 (  3) | 
+|   T   |  2025-02-18  |   3 (  3) |    2 (  2) |    4 (  4) |    7 (  7) | 
+|   W   |  2025-02-19  |   0 (  0) |    1 (  1) |    1 (  1) |    5 (  5) | 
+|   T   |  2025-02-20  |   2 (  2) |    3 (  3) |    6 (  6) |    5 (  5) | 
+|   F   |  2025-02-21  |   1 (  1) |    9 (  9) |    2 (  2) |    5 (  5) | 
+|   S   |  2025-02-22  |  10 ( 10) |    1 (  1) |    7 (  7) |    2 (  2) | 
+|   S   |  2025-02-23  |   8 (  8) |    8 (  8) |    0 (  0) |    3 (  3) | 
+|   M   |  2025-02-24  |   3 (  3) |    2 (  2) |    1 (  1) |    9 (  9) | 
+|   T   |  2025-02-25  |  10 ( 10) |   10 ( 10) |    9 (  9) |    4 (  4) | 
+|   W   |  2025-02-26  |   6 (  6) |    4 (  4) |    8 (  8) |    6 (  6) | 
+|   T   |  2025-02-27  |   8 (  8) |    0 (  0) |    1 (  1) |    6 (  6) | 
+|   F   |  2025-02-28  |   8 (  8) |    3 (  3) |    3 (  3) |    9 (  9) | 
+
+TOTAL POINTS (with rank)
+| Month |   FEBRUARY   | 164 (  1) |  153 (  3) |  161 (  2) |  145 (  4) | 
+
+
+Checking player stats: 
+Josh Player rounds: 28, Participated in (i.e. has game report) 100.0%
+Anna Player rounds: 28, Participated in (i.e. has game report) 100.0%
+Dorothy Player rounds: 28, Participated in (i.e. has game report) 100.0%
+Zebedee Player rounds: 28, Participated in (i.e. has game report) 100.0%

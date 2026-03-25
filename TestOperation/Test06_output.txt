@@ -1,0 +1,62 @@
+
+#### Running Test06DayResultsDiceRoll...
+
+Created Player: Player[displayName=Josh, email=wardlejj@wardle.com, joinDate=2025-03-25, deactivated=false]
+Created Player: Player[displayName=Anna, email=annakw@wardle.com, joinDate=2025-03-25, deactivated=false]
+Created Player: Player[displayName=Dorothy, email=dot@vincentlewis.com, joinDate=2025-03-25, deactivated=false]
+Created Player: Player[displayName=Zebedee, email=zeb@vincentlewis.com, joinDate=2025-03-25, deactivated=false]
+
+Created League: Diceroll League
+
+########## League Details for Diceroll League ############
+
+League[name=Diceroll League, status=IN_PROGRESS, start=2025-03-25, closed_on=NA]
+
+Owners
+Josh
+
+Players
+Josh (active)
+Anna (active)
+Dorothy (active)
+Zebedee (active)
+
+
+Email Invitations
+<None>
+
+Player Invitations
+<None>
+
+
+################################################
+
+Starting on 2025-03-25
+
+DAILY SCORES (with league points)
+Day status: PENDING
+Adding gameplay report for Player: Josh
+Day status: IN_PROGRESS
+Adding gameplay report for Player: Anna
+Day status: IN_PROGRESS
+Adding gameplay report for Player: Dorothy
+Day status: IN_PROGRESS
+Registering scores for all players: 
+Day status: CLOSED
+Summary 2025-03-25 (status: CLOSED)
+
+|   Scores  |   0 |    4 |    8 |   36 | 
+|   Points  |   3 |    1 |    0 |    0 | 
+|   Ranks   |   1 |    2 |    3 |    3 | 
+
+Checking stored game reports for 1st day of league: 
+Josh (2025-03-25) score: 0
+Anna (2025-03-25) score: 4
+Dorothy (2025-03-25) score: 8
+
+
+Checking player stats: 
+Josh Player rounds: 1, Participated in (i.e. has game report) 100.0%
+Anna Player rounds: 1, Participated in (i.e. has game report) 100.0%
+Dorothy Player rounds: 1, Participated in (i.e. has game report) 100.0%
+Zebedee Player rounds: 0, Participated in (i.e. has game report) 0.0%
